@@ -1,5 +1,5 @@
 # Japan Internal Migration Analysis
-An analysis on the domestic migration within Japan between 2020-2026. Dataset was cleaned using SQL, while dashboards/visualisations are made using Power BI. Note: DAX written in Power BI was AI-assisted due to my lack of experience with it 
+An analysis on the domestic migration within Japan between 2020-2026. Dataset was cleaned using SQL, while dashboards/visualisations are made using Power BI. Note: DAX written in Power BI was AI-assisted 
 
 Dataset used: https://www.e-stat.go.jp/en/dbview?sid=0003423613
 
@@ -43,7 +43,7 @@ Additionally, the graph for net migration as well as the cards has a slicer that
 
 This page shows the migration volumes changing over time. Migration shows a decline from 2020 to 2021, this is understandable due to travel bans and quarantine from COVID-19. Subsequently, when it was lifted, the migration shows initial recovery followed by growth. Monthly average in-migration substantially outperform out-migration, and even slowly increases across the years. This shows that the typical monthly migration has increased.
 
-The year-over-year migration enforces this pattern, with a 204.8% increase in 2022, with a sharp drop to 9.5%, 5.1% and 6.3% following 2023 to 2025. 2026 is excluded for the data abruptly stopping at July, so it wouldn't be accurate to include it.
+The year-over-year migration enforces this pattern, with a 204.8% increase in 2022, with a sharp drop to 9.5%, 5.1% and 6.3% following 2023 to 2025. 2026 is excluded as the data is only available up to July, so it wouldn't be accurate to include it for YoY comparisons.
 
 <img width="1449" height="813" alt="image" src="https://github.com/user-attachments/assets/94c929e8-57bd-4f17-ba36-b8663caa42ae" />
 
